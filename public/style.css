@@ -29,3 +29,5 @@ label{font-size:13px;color:var(--mu)}.box{background:var(--card);border:1px soli
 .g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bk{display:flex;justify-content:space-between;gap:8px;font-size:13px;border-bottom:1px solid var(--line);padding:6px 0}
 
 .cb{display:flex;align-items:center;gap:6px}.sm{font-size:13px}.pill{font-size:11px;padding:1px 8px;border-radius:9px;background:#3a2a10;color:var(--gold)}.pill.ok{background:#12351c;color:#6fd18a}
+.pay{margin-top:10px}.pay>div{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}.pay>div:last-child{border:0}.pay b{text-align:right;word-break:break-word}
+.pay>.hide{display:none}
